@@ -1,4 +1,5 @@
-## Hi there 👋
+UVU Computer Engineering 2028
+Minoring in Math, Physics, and CS
 
 <!--
 **Aaronjgu/Aaronjgu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
